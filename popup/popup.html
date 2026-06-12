@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo">BABE</span>
+    <span class="subtitle">Bullies And Bullying Eradicated</span>
+  </div>
+
+  <div class="section">
+    <div class="row">
+      <label class="toggle-label">Enable filtering</label>
+      <label class="switch">
+        <input type="checkbox" id="enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div class="kb-hint">Shortcut: Ctrl+Shift+B</div>
+  </div>
+
+  <div class="section">
+    <label class="section-label">Sensitivity</label>
+    <div class="radio-group">
+      <label class="radio-option">
+        <input type="radio" name="sensitivity" value="low">
+        <span>Low</span>
+      </label>
+      <label class="radio-option">
+        <input type="radio" name="sensitivity" value="medium" checked>
+        <span>Medium</span>
+      </label>
+      <label class="radio-option">
+        <input type="radio" name="sensitivity" value="high">
+        <span>High</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="section">
+    <label class="section-label" for="customWords">Custom blocked words</label>
+    <textarea id="customWords" rows="3" placeholder="One word per line"></textarea>
+    <button id="saveWords" class="btn">Save</button>
+  </div>
+
+  <div class="section stats">
+    <span>Messages hidden: <strong id="hiddenCount">0</strong></span>
+    <button id="resetStats" class="btn-link">Reset</button>
+  </div>
+
+  <div class="section log-link-section">
+    <button id="viewLog" class="btn btn-outline">View blocked content log</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

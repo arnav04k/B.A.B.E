@@ -1,0 +1,17 @@
+{
+  "name": "babe",
+  "version": "1.2.0",
+  "description": "Browser extension that detects and blurs bullying content on social media",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": [
+    "browser-extension",
+    "chrome-extension",
+    "anti-bullying",
+    "content-filter",
+    "social-media"
+  ],
+  "license": "MIT"
+}
